@@ -1,0 +1,7 @@
+# FolderFits
+
+> 1,905点から好きな絵柄を選んで、Windows・Macのフォルダアイコンを作成。色や下地、ラベルを変えてICO・ICNS・PNGで保存できます。写真はブラウザ内で処理します。
+
+- [アプリ](https://folderfits.kokokikaku.com/)
+- [使い方](https://folderfits.kokokikaku.com/guide.html)
+- [プライバシー](https://folderfits.kokokikaku.com/privacy.html)
