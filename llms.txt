@@ -5,6 +5,13 @@
 - [アプリ](https://folderfits.kokokikaku.com/)
 - [使い方](https://folderfits.kokokikaku.com/guide.html)
 - [プライバシー](https://folderfits.kokokikaku.com/privacy.html)
+- [中小企業・法人向けのフォルダ整理と命名ルール](https://folderfits.kokokikaku.com/business.html) FolderFitsは、仕事のフォルダを名前とアイコンで見分けやすくするツールです。12分野72セットから自社に近い例を選び、案件名と並びを無料で試せます。
+- [業種別フォルダ構成テンプレート72選](https://folderfits.kokokikaku.com/industry.html) 営業、経理、建設、医療、教育、制作など12分野の名前と並びの見本です。各セットを開くと、名前・順番・アイコンを変更できます。
+- [営業の案件別フォルダの作り方](https://folderfits.kokokikaku.com/sales.html) 受注の前後で置き場が変わると、見積と請求の突き合わせに時間がかかります。案件ごとに同じ6つの置き場を用意する例です。
+- [経理の月別フォルダ構成と領収書の整理](https://folderfits.kokokikaku.com/accounting.html) 月末の確認に使う資料を売上・仕入・領収書・経費精算・銀行明細・月次報告に分けます。紙を取り込んだ画像と集計表を混同しにくい並びです。
+- [建設業の工事写真と施工図のフォルダ整理](https://folderfits.kokokikaku.com/construction.html) 工事ごとに施工図、工程表、安全管理、工事写真、検査記録、竣工書類の6つを用意します。現場担当と事務担当が同じ工事番号で探せます。
+- [不動産会社の物件別フォルダと内見写真の整理](https://folderfits.kokokikaku.com/realestate.html) 物件ごとの図面や掲載写真と、申込者の情報を含む資料を使い分ける例です。鍵や契約書など、用途が伝わる絵柄を目印にします。
+- [映像制作の素材・編集・納品フォルダの分け方](https://folderfits.kokokikaku.com/media.html) 素材、プロジェクトファイル、書き出し済みの映像を分けて、別の担当者でも編集を引き継げる構成にします。
 - [Windowsでフォルダアイコンを変更する方法](https://folderfits.kokokikaku.com/windows.html) Windows用のICOを作り、フォルダのプロパティから指定します。FolderFitsはブラウザでアイコンを作成し、パソコンの設定はご自身で変更できます。
 - [Macでフォルダアイコンを好きな画像に変える方法](https://folderfits.kokokikaku.com/mac.html) Macでは画像をコピーして、Finderの「情報を見る」からフォルダに貼り付けます。透過PNGにすれば、フォルダの周囲が透明になります。
 - [フォルダアイコンの作例と選び方](https://folderfits.kokokikaku.com/examples.html) 仕事、家族の写真、趣味の資料。フォルダに入れるものから、絵柄や目印を選んでみましょう。
