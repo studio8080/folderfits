@@ -1,7 +1,12 @@
 # FolderFits
 
-> 1,905点から好きな絵柄を選んで、Windows・Macのフォルダアイコンを作成。色や下地、ラベルを変えてICO・ICNS・PNGで保存できます。写真はブラウザ内で処理します。
+> 2,122点から好きな絵柄を選んで、Windows・Macのフォルダアイコンを作成。色や下地、ラベルを変えてICO・ICNS・PNGで保存できます。写真はブラウザ内で処理します。
 
 - [アプリ](https://folderfits.kokokikaku.com/)
 - [使い方](https://folderfits.kokokikaku.com/guide.html)
 - [プライバシー](https://folderfits.kokokikaku.com/privacy.html)
+- [Windowsでフォルダアイコンを変更する方法](https://folderfits.kokokikaku.com/windows.html) Windows用のICOを作り、フォルダのプロパティから指定します。FolderFitsはブラウザでアイコンを作成し、パソコンの設定はご自身で変更できます。
+- [Macでフォルダアイコンを好きな画像に変える方法](https://folderfits.kokokikaku.com/mac.html) Macでは画像をコピーして、Finderの「情報を見る」からフォルダに貼り付けます。透過PNGにすれば、フォルダの周囲が透明になります。
+- [フォルダアイコンの作例と選び方](https://folderfits.kokokikaku.com/examples.html) 仕事、家族の写真、趣味の資料。フォルダに入れるものから、絵柄や目印を選んでみましょう。
+- [FolderFits Proの無料体験](https://folderfits.kokokikaku.com/pro.html) 高解像度の透過PNGと、最大6点の一括ZIPを今すぐ試せます。登録やカード入力は不要です。自動で有料に切り替わることはありません。
+- [FolderFitsの更新履歴](https://folderfits.kokokikaku.com/updates.html) 使える絵柄、編集機能、保存方法の変更をお知らせします。
